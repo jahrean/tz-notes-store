@@ -247,10 +247,15 @@ function NoteDetailsContent(){
               onSubmit={handleCheckAndUnlock}
               className="mt-6 border-t border-emerald-200 pt-4"
             >
-              <p className="text-xs font-bold text-slate-800">
-                {lang === "en"
-                  ? "Already Paid? Unlock Full PDF:"
-                  : "Umeshalipa? Fungua PDF Kamili:"}
+              <p className="text-xs text-slate-600 mb-1">
+                  {lang === "en"
+                     ? "Scroll to read 10 pages of notes"
+                       : "Sogeza chini kusoma kurasa 10 za notisi"}
+              </p>
+                   <p className="text-xs font-bold text-slate-800">
+                  {lang === "en"
+                   ? "Already Paid? Unlock Full PDF:"
+                   : "Umeshalipa? Fungua PDF Kamili:"}
               </p>
               <a
               href={`https://wa.me/255778208688?text=${encodeURIComponent(
